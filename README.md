@@ -1,8 +1,8 @@
 # Alex Sindhwani
 
-Computer Science and Business student at Western, born and raised in the prairies. I'm from Saskatoon, pretty much the middle of nowhere, and honestly that's something I hold close. Also something that comes into play and has mini easter eggs all over my projects!
+Computer Science and Business student at Western, born and raised in the prairies. 
 
-My projects all started small. One started with students in residence complaining about the same stuff, and another started with me throwing a football around my room and wanting something on the wall to catch it.
+My projects all started small. One started with students in residence complaining about the same stuff, and another started with me throwing a football around my room and wanting something on the wall to catch it. I do just love making fun stuff!
 
 ## Stuff I've built
 
