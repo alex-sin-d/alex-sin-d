@@ -21,6 +21,6 @@ born and raised in the prairies :)
 
 ## Outside of all that
 
-F1, football, lifting and snowboarding(really excited to start the season :) ).
+F1, football, lifting and snowboarding(really excited to start the season).
 
 [alexsindhwani.com](https://alexsindhwani.com) · [LinkedIn](https://www.linkedin.com/in/alex-sindhwani-a6b690382/)
