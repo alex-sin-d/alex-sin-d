@@ -14,12 +14,13 @@ born and raised in the prairies :)
   
 - **[Lap 0](https://github.com/alex-sin-d/lap-0)**: my old Grade 12 final, and honestly the first thing that made me appreciate coding in general. It's a strategy game where you play the race engineer for an F1 team, Alpine, at the first race of the 2026 season. That's the person who makes the calls from the pit wall, so you decide which tyres your two drivers, Gasly and Colapinto, start on and when they come in for fresh ones, all through a fake work desktop with its own inbox, and the results screen changes based on the calls you made. I wrote every line of it by hand, back when coding still meant typing it all out yourself, and the simple, kind of repetitive structure just clicked for me logically in a way that's stuck ever since. I left it exactly how I wrote it, "intro stuf" comments and all, and I let a mini tear of nostalgia out putting it up here. [Play it here.](https://alex-sin-d.github.io/lap-0/)
 
-## Right now
+## right now status
 
 - Getting ballThrow's Proto 1 to call where a throw is going to land
 - PM intern at the University Students' Council
+- finals szn is pretty hard
 
-## Outside of all that
+## Outside of all that 
 
 F1, football, lifting and snowboarding(really excited to start the season).
 
