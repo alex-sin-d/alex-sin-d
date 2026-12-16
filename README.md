@@ -1,10 +1,10 @@
 # Alex Sindhwani
 
-Computer Science and Business student at Western, born and raised in the prairies. 
+cs + ivey hba(fingers crossed, i'm aeo2 right now)
 
-My projects all started small. One started with students in residence complaining about the same stuff, and another started with me throwing a football around my room and wanting something on the wall to catch it. I do just love making fun stuff!
+born and raised in the prairies :)
 
-## Stuff I've built
+## cool stuff I've built
 
 - **[My site](https://github.com/alex-sin-d/port)**: [alexsindhwani.com](https://alexsindhwani.com), built around a 3D printer that prints out my work. A really cool simple design that I think displays all my accomplishments in a timely and creative manner.
   
