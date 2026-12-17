@@ -20,7 +20,7 @@ born and raised in the prairies :)
 - PM intern at the University Students' Council
 - finals szn is pretty hard
 
-## Outside of all that 
+## outside of all that 
 
 F1, football, lifting and snowboarding(really excited to start the season).
 
