@@ -8,7 +8,7 @@ born and raised in the prairies :)
 
 - **[My site](https://github.com/alex-sin-d/port)**: [alexsindhwani.com](https://alexsindhwani.com), built around a 3D printer that prints out my work. A really cool simple design that I think displays all my accomplishments in a timely and creative manner.
   
-- **[ballThrow](https://github.com/alex-sin-d/ballthrow-showcase)**: I've always been a football guy, so I'm building a receiver on my wall that catches a thrown football. It got into the Western Accelerator, so the code's private for now, but the build's all there.
+- **[ballThrow](https://github.com/alex-sin-d/ballthrow-showcase)**: I've always been a football guy, so I'm building a receiver on my wall that catches a thrown football. It got into the Western Accelerator, so the code's private for now, but the build's all there. - https://ballthrow.alexsindhwani.com/
   
 - **[OWeek 2026](https://github.com/alex-sin-d/oweek_2026)**: an orientation app prototype I built and pitched to the USC, with a campus map, all 169 OWeek events and a 51-stop passport you fill in by actually walking around campus. They ended up using it as the reference for their official app, and now I'm helping with their official 2027 rollout western student app.
   
