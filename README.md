@@ -1,4 +1,4 @@
-# Alex Sindhwani
+# alex sindhwani
 
 cs + ivey hba(fingers crossed, i'm aeo2 right now)
 
